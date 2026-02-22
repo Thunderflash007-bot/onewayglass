@@ -1,0 +1,14 @@
+name: GiveGlass
+version: 1.0.0
+main: de.tth.giveglass.GiveGlassPlugin
+api-version: '1.21'
+author: tth
+commands:
+  giveglass:
+    description: Gives a hybrid one-way glass barrier item.
+    usage: /giveglass <material>
+    permission: giveglass.use
+permissions:
+  giveglass.use:
+    description: Allows using /giveglass
+    default: op

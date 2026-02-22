@@ -1,0 +1,8 @@
+de/tth/giveglass/GiveGlassPlugin.class
+de/tth/giveglass/manager/GlassManager.class
+de/tth/giveglass/util/RotationUtil$1.class
+de/tth/giveglass/listeners/BlockBreakListener.class
+de/tth/giveglass/commands/GiveGlassTabCompleter.class
+de/tth/giveglass/commands/GiveGlassCommand.class
+de/tth/giveglass/util/RotationUtil.class
+de/tth/giveglass/listeners/BlockPlaceListener.class

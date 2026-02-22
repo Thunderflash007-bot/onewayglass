@@ -1,0 +1,7 @@
+/workspaces/onewayglass/src/main/java/de/tth/giveglass/GiveGlassPlugin.java
+/workspaces/onewayglass/src/main/java/de/tth/giveglass/commands/GiveGlassCommand.java
+/workspaces/onewayglass/src/main/java/de/tth/giveglass/commands/GiveGlassTabCompleter.java
+/workspaces/onewayglass/src/main/java/de/tth/giveglass/listeners/BlockBreakListener.java
+/workspaces/onewayglass/src/main/java/de/tth/giveglass/listeners/BlockPlaceListener.java
+/workspaces/onewayglass/src/main/java/de/tth/giveglass/manager/GlassManager.java
+/workspaces/onewayglass/src/main/java/de/tth/giveglass/util/RotationUtil.java
